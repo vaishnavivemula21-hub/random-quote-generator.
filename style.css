@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root { font-family: 'DM Sans', sans-serif; color: #242326; background: #f6f4ef; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+.page { width: min(900px, 92%); margin: 0 auto; padding: 42px 0 28px; }
+.header { text-align: center; margin-bottom: 34px; }
+.logo { font-size: 24px; font-weight: 700; letter-spacing: -.7px; }
+.header p { margin: 7px 0 0; color: #77737a; font-size: 14px; }
+.quote-card { background: #fff; border: 1px solid #ece8e0; border-radius: 22px; padding: 48px 9%; text-align: center; box-shadow: 0 15px 45px #2820180b; }
+.eyebrow { color: #9a7951; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
+.quote-mark { height: 55px; margin-top: 15px; color: #c4a77f; font: 76px/1 'Playfair Display', serif; }
+.quote-card h1 { max-width: 650px; margin: 15px auto 18px; font: 600 clamp(25px, 4vw, 39px)/1.35 'Playfair Display', serif; }
+.author { color: #77737a; font-size: 14px; }
+.new-quote { margin-top: 22px; padding: 14px 23px; border: 0; border-radius: 999px; background: #29262b; color: white; font: 600 14px 'DM Sans', sans-serif; cursor: pointer; transition: .2s; }
+.new-quote:hover { background: #806344; transform: translateY(-1px); }
+.new-quote:disabled { opacity: .65; cursor: wait; }
+.new-quote span { margin-left: 10px; }
+.error { color: #b42318; font-size: 13px; margin-bottom: 0; }
+.history-section { margin-top: 42px; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 17px; }
+.section-heading h2 { margin: 6px 0 0; font: 600 27px 'Playfair Display', serif; }
+.count { color: #77737a; font-size: 12px; background: #ebe7df; padding: 7px 12px; border-radius: 20px; }
+.empty { padding: 28px; border: 1px dashed #d7d0c5; border-radius: 14px; text-align: center; color: #89838a; font-size: 14px; }
+.history-list { display: grid; gap: 12px; }
+.history-item { padding: 20px 23px; background: #fff; border: 1px solid #ece8e0; border-radius: 14px; }
+.history-item p { margin: 0 0 13px; font: 500 17px/1.5 'Playfair Display', serif; }
+.history-meta { display: flex; justify-content: space-between; gap: 12px; color: #817b80; font-size: 11px; }
+footer { text-align: center; color: #99939a; font-size: 11px; margin-top: 42px; }
+@media (max-width: 560px) { .page { padding-top: 28px; } .quote-card { padding: 35px 7%; } .history-meta { flex-direction: column; } .section-heading h2 { font-size: 24px; } }
